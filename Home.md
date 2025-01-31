@@ -12,6 +12,10 @@ If there is a newer version on the Releases page, poke Drezzer on the [Discord s
 * Run Desktop Mate once and exit out of the game by righ clicking on the character and selecting Quit from the popup menu.
 
 ### 2. Download and install MelonLoader
+* Download .NET for Windows [here](https://dotnet.microsoft.com/en-us/download) and run the installer.
+  * you can use version 8 or 9, they will both work.
+* Download the Microsoft Visual C++ package from [here](https://aka.ms/vs/17/release/vc_redist.x64.exe) and run the installer.
+   * Both of these are links to the official MS source pages.
 * Download MelonLoader.Installer.exe. – [Here](https://melonloader.b-cdn.net/MelonLoader.Installer.exe)
 * Run MelonLoader.Installer.exe.
 * Desktop Mate should show up in the list. If it does, click on Desktop Mate.
