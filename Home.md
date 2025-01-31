@@ -42,7 +42,7 @@ If there is a newer version on the Releases page, poke Drezzer on the [Discord s
   *  `UserLibs/` with required libraries
 
 
-### 4, Configure MateChat**
+### 4, Configure MateChat
 * Start Desktop Mate from Steam.
  * It will take a minute or two to load the first time, as MelonLoader has to decompile the Desktop Mate exe. 
  * You'll see a white screen and possibly a terminal window with debug info. 
