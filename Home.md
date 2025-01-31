@@ -48,8 +48,7 @@ If there is a newer version on the Releases page, poke Drezzer on the [Discord s
  * You'll see a white screen and possibly a terminal window with debug info. 
 * Right-click on the character and select MateChat from the menu.
 * Click 'Open Config' in the window that pops up.
-* Configure your settings following the information at [API Configuration](https://github.com/dvhsh/matechat/blob/main/OtherAPI.md)
-   ****FIX THIS****
+* Configure your settings following the information at [API Configuration]( https://github.com/dvhsh/matechat/wiki/API-Configuration)
 * Close the terminal window
 * Click 'Reload Config' in the MateChat window that should still be open.
 * If you need to edit the configuration later, you can find the configuration file at UserData/MateChat.cfg in the Desktop Mate folder. 
